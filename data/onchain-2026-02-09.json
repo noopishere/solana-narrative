@@ -1,0 +1,13 @@
+[
+  {
+    "type": "usage_spike",
+    "metric": "DEX_Volume",
+    "timestamp": "2026-02-09T08:27:44.155Z",
+    "description": "Jupiter and Raydium seeing elevated activity (typical for memecoin launches)"
+  },
+  {
+    "type": "token_launch",
+    "timestamp": "2026-02-09T08:27:44.155Z",
+    "description": "Elevated memecoin launch activity detected on pump.fun"
+  }
+]

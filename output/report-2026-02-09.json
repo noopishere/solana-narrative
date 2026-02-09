@@ -1,0 +1,597 @@
+{
+  "generatedAt": "2026-02-09T08:29:27.804Z",
+  "period": "Last 14 days",
+  "narratives": [
+    {
+      "id": "wallet",
+      "title": "Wallets",
+      "summary": "Wallets is seeing developer activity on Solana. Notable new repos: solana-ai-agent-mvp (⭐30), x402-Five-Proxy (⭐18), openclaw-solana-plugins (⭐15). This suggests builders are investing in this area.",
+      "evidence": {
+        "tweets": [],
+        "repos": [
+          {
+            "name": "solana-ai-agent-mvp",
+            "fullName": "roswelly/solana-ai-agent-mvp",
+            "description": "Solana AI agent - Swap tokens, manage wallets, transfer funds, and stake SOL - all without human intervention solana ai agent.",
+            "url": "https://github.com/roswelly/solana-ai-agent-mvp",
+            "stars": 30,
+            "forks": 30,
+            "createdAt": "2026-01-29T17:43:31.000Z",
+            "updatedAt": "2026-02-08T19:44:44.000Z",
+            "pushedAt": "2026-02-06T07:35:56.000Z",
+            "language": "JavaScript",
+            "topics": [
+              "ai-agent",
+              "automated-trading",
+              "autonomous-agent",
+              "solana-ai-agent"
+            ]
+          },
+          {
+            "name": "x402-Five-Proxy",
+            "fullName": "ElliteAnts/x402-Five-Proxy",
+            "description": "A Next.js proxy implementing end-to-end x402 gateway integration — enabling payment-gated APIs and resources with on-chain USDC settlement on Solana, no accounts required.",
+            "url": "https://github.com/ElliteAnts/x402-Five-Proxy",
+            "stars": 18,
+            "forks": 10,
+            "createdAt": "2026-02-03T12:42:58.000Z",
+            "updatedAt": "2026-02-04T06:27:48.000Z",
+            "pushedAt": "2026-02-03T16:55:19.000Z",
+            "language": "CSS",
+            "topics": [
+              "agentic-payments",
+              "api-monetization",
+              "http-402",
+              "micropayments",
+              "payment-middleware",
+              "payment-proxy",
+              "web3-payments",
+              "x402",
+              "x402-gateway",
+              "x402-payment"
+            ]
+          },
+          {
+            "name": "openclaw-solana-plugins",
+            "fullName": "solana-clawd/openclaw-solana-plugins",
+            "description": "OpenClaw Solana Wallet Plugin - Add Solana wallet capabilities to any OpenClaw agent",
+            "url": "https://github.com/solana-clawd/openclaw-solana-plugins",
+            "stars": 15,
+            "forks": 5,
+            "createdAt": "2026-01-30T22:36:38.000Z",
+            "updatedAt": "2026-02-06T18:25:53.000Z",
+            "pushedAt": "2026-01-30T22:36:44.000Z",
+            "language": "JavaScript",
+            "topics": []
+          },
+          {
+            "name": "solana-wallet-tracker",
+            "fullName": "orbitflare/solana-wallet-tracker",
+            "description": "A real-time solana wallet tracker built using Orbitflare Jetstream.",
+            "url": "https://github.com/orbitflare/solana-wallet-tracker",
+            "stars": 14,
+            "forks": 0,
+            "createdAt": "2026-01-29T23:22:03.000Z",
+            "updatedAt": "2026-02-06T19:57:47.000Z",
+            "pushedAt": "2026-02-02T14:12:33.000Z",
+            "language": "Rust",
+            "topics": []
+          },
+          {
+            "name": "vectix-nexus",
+            "fullName": "SemiuAdesina/vectix-nexus",
+            "description": "Enterprise-grade platform for deploying autonomous AI trading agents on Solana. Built on ElizaOS with secure wallet infrastructure, institutional-grade security, and full US regulatory compliance.",
+            "url": "https://github.com/SemiuAdesina/vectix-nexus",
+            "stars": 10,
+            "forks": 0,
+            "createdAt": "2026-01-27T19:56:56.000Z",
+            "updatedAt": "2026-02-08T16:33:05.000Z",
+            "pushedAt": "2026-02-08T16:33:01.000Z",
+            "language": "TypeScript",
+            "topics": []
+          }
+        ],
+        "onchain": []
+      },
+      "confidence": 59,
+      "momentum": "accelerating",
+      "detectedAt": "2026-02-09T08:29:27.804Z"
+    },
+    {
+      "id": "ai-agents",
+      "title": "AI/Agents",
+      "summary": "AI/Agents is seeing developer activity on Solana. Notable new repos: solana-ai-agent-mvp (⭐30), x402-Five-Proxy (⭐18), openclaw-solana-plugins (⭐15). This suggests builders are investing in this area.",
+      "evidence": {
+        "tweets": [],
+        "repos": [
+          {
+            "name": "solana-ai-agent-mvp",
+            "fullName": "roswelly/solana-ai-agent-mvp",
+            "description": "Solana AI agent - Swap tokens, manage wallets, transfer funds, and stake SOL - all without human intervention solana ai agent.",
+            "url": "https://github.com/roswelly/solana-ai-agent-mvp",
+            "stars": 30,
+            "forks": 30,
+            "createdAt": "2026-01-29T17:43:31.000Z",
+            "updatedAt": "2026-02-08T19:44:44.000Z",
+            "pushedAt": "2026-02-06T07:35:56.000Z",
+            "language": "JavaScript",
+            "topics": [
+              "ai-agent",
+              "automated-trading",
+              "autonomous-agent",
+              "solana-ai-agent"
+            ]
+          },
+          {
+            "name": "x402-Five-Proxy",
+            "fullName": "ElliteAnts/x402-Five-Proxy",
+            "description": "A Next.js proxy implementing end-to-end x402 gateway integration — enabling payment-gated APIs and resources with on-chain USDC settlement on Solana, no accounts required.",
+            "url": "https://github.com/ElliteAnts/x402-Five-Proxy",
+            "stars": 18,
+            "forks": 10,
+            "createdAt": "2026-02-03T12:42:58.000Z",
+            "updatedAt": "2026-02-04T06:27:48.000Z",
+            "pushedAt": "2026-02-03T16:55:19.000Z",
+            "language": "CSS",
+            "topics": [
+              "agentic-payments",
+              "api-monetization",
+              "http-402",
+              "micropayments",
+              "payment-middleware",
+              "payment-proxy",
+              "web3-payments",
+              "x402",
+              "x402-gateway",
+              "x402-payment"
+            ]
+          },
+          {
+            "name": "openclaw-solana-plugins",
+            "fullName": "solana-clawd/openclaw-solana-plugins",
+            "description": "OpenClaw Solana Wallet Plugin - Add Solana wallet capabilities to any OpenClaw agent",
+            "url": "https://github.com/solana-clawd/openclaw-solana-plugins",
+            "stars": 15,
+            "forks": 5,
+            "createdAt": "2026-01-30T22:36:38.000Z",
+            "updatedAt": "2026-02-06T18:25:53.000Z",
+            "pushedAt": "2026-01-30T22:36:44.000Z",
+            "language": "JavaScript",
+            "topics": []
+          },
+          {
+            "name": "vectix-nexus",
+            "fullName": "SemiuAdesina/vectix-nexus",
+            "description": "Enterprise-grade platform for deploying autonomous AI trading agents on Solana. Built on ElizaOS with secure wallet infrastructure, institutional-grade security, and full US regulatory compliance.",
+            "url": "https://github.com/SemiuAdesina/vectix-nexus",
+            "stars": 10,
+            "forks": 0,
+            "createdAt": "2026-01-27T19:56:56.000Z",
+            "updatedAt": "2026-02-08T16:33:05.000Z",
+            "pushedAt": "2026-02-08T16:33:01.000Z",
+            "language": "TypeScript",
+            "topics": []
+          },
+          {
+            "name": "x402-deploy",
+            "fullName": "nirholas/x402-deploy",
+            "description": "Turn any API or MCP server into a paid service with x402 ",
+            "url": "https://github.com/nirholas/x402-deploy",
+            "stars": 9,
+            "forks": 0,
+            "createdAt": "2026-01-30T07:43:34.000Z",
+            "updatedAt": "2026-02-08T19:20:16.000Z",
+            "pushedAt": "2026-02-08T08:11:39.000Z",
+            "language": "TypeScript",
+            "topics": [
+              "agent",
+              "agents",
+              "ai",
+              "base",
+              "claude",
+              "crypto",
+              "cryptocurrency",
+              "ethereum",
+              "llm",
+              "mcp",
+              "model-context-protocol",
+              "solana",
+              "x402"
+            ]
+          }
+        ],
+        "onchain": []
+      },
+      "confidence": 55,
+      "momentum": "accelerating",
+      "detectedAt": "2026-02-09T08:29:27.804Z"
+    },
+    {
+      "id": "defi",
+      "title": "DeFi",
+      "summary": "DeFi is seeing developer activity on Solana. Notable new repos: solana-ai-agent-mvp (⭐30), dex-pinocchio-cpi (⭐15), solana-pinocchio-amm-workshop (⭐6). This suggests builders are investing in this area.",
+      "evidence": {
+        "tweets": [],
+        "repos": [
+          {
+            "name": "solana-ai-agent-mvp",
+            "fullName": "roswelly/solana-ai-agent-mvp",
+            "description": "Solana AI agent - Swap tokens, manage wallets, transfer funds, and stake SOL - all without human intervention solana ai agent.",
+            "url": "https://github.com/roswelly/solana-ai-agent-mvp",
+            "stars": 30,
+            "forks": 30,
+            "createdAt": "2026-01-29T17:43:31.000Z",
+            "updatedAt": "2026-02-08T19:44:44.000Z",
+            "pushedAt": "2026-02-06T07:35:56.000Z",
+            "language": "JavaScript",
+            "topics": [
+              "ai-agent",
+              "automated-trading",
+              "autonomous-agent",
+              "solana-ai-agent"
+            ]
+          },
+          {
+            "name": "dex-pinocchio-cpi",
+            "fullName": "vnxfsc/dex-pinocchio-cpi",
+            "description": "Pinocchio-compatible CPI client library for Solana DEX programs. Supports 35 major DEX protocols.",
+            "url": "https://github.com/vnxfsc/dex-pinocchio-cpi",
+            "stars": 15,
+            "forks": 11,
+            "createdAt": "2026-02-03T14:21:43.000Z",
+            "updatedAt": "2026-02-07T11:52:37.000Z",
+            "pushedAt": "2026-02-03T18:41:20.000Z",
+            "language": "Rust",
+            "topics": []
+          },
+          {
+            "name": "solana-pinocchio-amm-workshop",
+            "fullName": "qiaopengjun5162/solana-pinocchio-amm-workshop",
+            "description": "",
+            "url": "https://github.com/qiaopengjun5162/solana-pinocchio-amm-workshop",
+            "stars": 6,
+            "forks": 3,
+            "createdAt": "2026-01-30T04:21:27.000Z",
+            "updatedAt": "2026-02-05T03:14:34.000Z",
+            "pushedAt": "2026-01-30T09:56:57.000Z",
+            "language": "Rust",
+            "topics": []
+          },
+          {
+            "name": "ScreenerBot",
+            "fullName": "screenerbotio/ScreenerBot",
+            "description": "High-performance Solana trading bot with AI-powered analysis",
+            "url": "https://github.com/screenerbotio/ScreenerBot",
+            "stars": 6,
+            "forks": 0,
+            "createdAt": "2026-02-08T21:52:39.000Z",
+            "updatedAt": "2026-02-09T03:36:00.000Z",
+            "pushedAt": "2026-02-08T23:04:42.000Z",
+            "language": "Rust",
+            "topics": [
+              "algorithmic-trading",
+              "cryptocurrency",
+              "dexscreener",
+              "fluxbeam",
+              "geckoterminal",
+              "gmgn",
+              "jupiter",
+              "meteora",
+              "moonit",
+              "orca",
+              "pump",
+              "pumpdotfun",
+              "raydium",
+              "rugcheck",
+              "rust",
+              "screenerbot",
+              "solana",
+              "telegram-bot",
+              "trade",
+              "trading-bot"
+            ]
+          },
+          {
+            "name": "pumpfun-terminal",
+            "fullName": "slightlyuseless/pumpfun-terminal",
+            "description": "Pump Terminal is a self hosted web-based Solana token launcher and trading console for Pump.fun workflows. It provides a tabbed UI for token templates, wallet management, launches, batch trading, and live logs.",
+            "url": "https://github.com/slightlyuseless/pumpfun-terminal",
+            "stars": 6,
+            "forks": 2,
+            "createdAt": "2026-02-08T15:16:25.000Z",
+            "updatedAt": "2026-02-08T22:25:10.000Z",
+            "pushedAt": "2026-02-08T16:55:55.000Z",
+            "language": "JavaScript",
+            "topics": [
+              "bot",
+              "cryptocurrency",
+              "memecoin-bot",
+              "memecoin-creation",
+              "memecoins",
+              "pumpdotfun",
+              "pumpfun",
+              "pumpfun-bot",
+              "pumpfun-terminal",
+              "pumpswap",
+              "pumpswap-bot",
+              "pumpswap-buy-bot",
+              "solana",
+              "solana-token-launcher",
+              "token-creation",
+              "token-creator",
+              "token-launcher",
+              "trading"
+            ]
+          }
+        ],
+        "onchain": []
+      },
+      "confidence": 45,
+      "momentum": "accelerating",
+      "detectedAt": "2026-02-09T08:29:27.804Z"
+    },
+    {
+      "id": "infra",
+      "title": "Infrastructure",
+      "summary": "Infrastructure is seeing developer activity on Solana. Notable new repos: x402-Five-Proxy (⭐18), x402-deploy (⭐9), validator0x (⭐8). This suggests builders are investing in this area.",
+      "evidence": {
+        "tweets": [],
+        "repos": [
+          {
+            "name": "x402-Five-Proxy",
+            "fullName": "ElliteAnts/x402-Five-Proxy",
+            "description": "A Next.js proxy implementing end-to-end x402 gateway integration — enabling payment-gated APIs and resources with on-chain USDC settlement on Solana, no accounts required.",
+            "url": "https://github.com/ElliteAnts/x402-Five-Proxy",
+            "stars": 18,
+            "forks": 10,
+            "createdAt": "2026-02-03T12:42:58.000Z",
+            "updatedAt": "2026-02-04T06:27:48.000Z",
+            "pushedAt": "2026-02-03T16:55:19.000Z",
+            "language": "CSS",
+            "topics": [
+              "agentic-payments",
+              "api-monetization",
+              "http-402",
+              "micropayments",
+              "payment-middleware",
+              "payment-proxy",
+              "web3-payments",
+              "x402",
+              "x402-gateway",
+              "x402-payment"
+            ]
+          },
+          {
+            "name": "x402-deploy",
+            "fullName": "nirholas/x402-deploy",
+            "description": "Turn any API or MCP server into a paid service with x402 ",
+            "url": "https://github.com/nirholas/x402-deploy",
+            "stars": 9,
+            "forks": 0,
+            "createdAt": "2026-01-30T07:43:34.000Z",
+            "updatedAt": "2026-02-08T19:20:16.000Z",
+            "pushedAt": "2026-02-08T08:11:39.000Z",
+            "language": "TypeScript",
+            "topics": [
+              "agent",
+              "agents",
+              "ai",
+              "base",
+              "claude",
+              "crypto",
+              "cryptocurrency",
+              "ethereum",
+              "llm",
+              "mcp",
+              "model-context-protocol",
+              "solana",
+              "x402"
+            ]
+          },
+          {
+            "name": "validator0x",
+            "fullName": "Samarth208P/validator0x",
+            "description": "A production-ready, zero-dependency wallet address validator and formatter for Ethereum, Solana, Bitcoin, and Polygon.",
+            "url": "https://github.com/Samarth208P/validator0x",
+            "stars": 8,
+            "forks": 0,
+            "createdAt": "2026-01-27T13:03:36.000Z",
+            "updatedAt": "2026-01-29T09:58:35.000Z",
+            "pushedAt": "2026-01-29T09:58:31.000Z",
+            "language": "HTML",
+            "topics": []
+          },
+          {
+            "name": "solana-game-skill",
+            "fullName": "solanabr/solana-game-skill",
+            "description": "Claude Code skills for C#, Solana Unity SDK, Solana Mobile and Playsolana Unity SDK.",
+            "url": "https://github.com/solanabr/solana-game-skill",
+            "stars": 4,
+            "forks": 0,
+            "createdAt": "2026-01-29T18:11:00.000Z",
+            "updatedAt": "2026-02-05T23:09:20.000Z",
+            "pushedAt": "2026-01-30T00:05:57.000Z",
+            "language": "Shell",
+            "topics": [
+              "claude-code-skills",
+              "claude-skill",
+              "playsolana",
+              "solana-claude",
+              "solana-game",
+              "solana-mobile",
+              "solana-skill",
+              "solana-unity",
+              "unity-sdk"
+            ]
+          },
+          {
+            "name": "landingbench",
+            "fullName": "solstackapp/landingbench",
+            "description": "Fast Solana forwarder benchmark: sends durable‑nonce txs to multiple endpoints and attributes landing latency via a single gRPC stream.",
+            "url": "https://github.com/solstackapp/landingbench",
+            "stars": 4,
+            "forks": 0,
+            "createdAt": "2026-02-01T14:19:28.000Z",
+            "updatedAt": "2026-02-06T17:49:01.000Z",
+            "pushedAt": "2026-02-01T14:45:35.000Z",
+            "language": "Rust",
+            "topics": []
+          }
+        ],
+        "onchain": []
+      },
+      "confidence": 37,
+      "momentum": "accelerating",
+      "detectedAt": "2026-02-09T08:29:27.804Z"
+    },
+    {
+      "id": "tooling",
+      "title": "Developer Tools",
+      "summary": "Developer Tools is seeing developer activity on Solana. Notable new repos: dex-pinocchio-cpi (⭐15), solana-bpf-reverse (⭐12), arcium-dev-skill (⭐4). This suggests builders are investing in this area.",
+      "evidence": {
+        "tweets": [],
+        "repos": [
+          {
+            "name": "dex-pinocchio-cpi",
+            "fullName": "vnxfsc/dex-pinocchio-cpi",
+            "description": "Pinocchio-compatible CPI client library for Solana DEX programs. Supports 35 major DEX protocols.",
+            "url": "https://github.com/vnxfsc/dex-pinocchio-cpi",
+            "stars": 15,
+            "forks": 11,
+            "createdAt": "2026-02-03T14:21:43.000Z",
+            "updatedAt": "2026-02-07T11:52:37.000Z",
+            "pushedAt": "2026-02-03T18:41:20.000Z",
+            "language": "Rust",
+            "topics": []
+          },
+          {
+            "name": "solana-bpf-reverse",
+            "fullName": "vnxfsc/solana-bpf-reverse",
+            "description": "A comprehensive reverse engineering toolkit for Solana BPF programs. Analyze compiled `.so` files to understand program logic, detect vulnerabilities, and recover source code.",
+            "url": "https://github.com/vnxfsc/solana-bpf-reverse",
+            "stars": 12,
+            "forks": 27,
+            "createdAt": "2026-02-04T11:07:17.000Z",
+            "updatedAt": "2026-02-09T06:10:55.000Z",
+            "pushedAt": "2026-02-04T11:13:21.000Z",
+            "language": "Python",
+            "topics": []
+          },
+          {
+            "name": "arcium-dev-skill",
+            "fullName": "outsmartchad/arcium-dev-skill",
+            "description": "Claude Code skill for building privacy-preserving Solana programs with Arcium MPC. Covers Arcis circuits, encryption patterns, ArgBuilder, and arcium cli deployment.",
+            "url": "https://github.com/outsmartchad/arcium-dev-skill",
+            "stars": 4,
+            "forks": 0,
+            "createdAt": "2026-01-30T07:49:18.000Z",
+            "updatedAt": "2026-02-06T05:14:53.000Z",
+            "pushedAt": "2026-01-30T07:54:56.000Z",
+            "language": "Unknown",
+            "topics": []
+          },
+          {
+            "name": "marketstack-go",
+            "fullName": "tigusigalpa/marketstack-go",
+            "description": "Idiomatic Go client library for Marketstack API. Provides easy access to real-time, intraday, and historical stock market data from 70+ global exchanges. Features context support, type-safe requests/responses, comprehensive tests (75.8% coverage), and production-ready error handling. MIT licensed.",
+            "url": "https://github.com/tigusigalpa/marketstack-go",
+            "stars": 4,
+            "forks": 0,
+            "createdAt": "2026-01-31T10:45:19.000Z",
+            "updatedAt": "2026-02-01T16:26:46.000Z",
+            "pushedAt": "2026-01-31T10:54:01.000Z",
+            "language": "Go",
+            "topics": [
+              "api",
+              "bitcoin",
+              "chainlink",
+              "finance",
+              "finance-management",
+              "go",
+              "golang",
+              "golang-library",
+              "golang-package",
+              "macd",
+              "macd-indicator",
+              "marketstack",
+              "marketstack-api",
+              "near-protocol",
+              "rest",
+              "rsi",
+              "rsi-strategy",
+              "solana"
+            ]
+          },
+          {
+            "name": "typescript-sdk",
+            "fullName": "Heaven323555/typescript-sdk",
+            "description": "🚀 Build and manage your MCP applications seamlessly with our TypeScript SDK, enhancing integration and development efficiency.",
+            "url": "https://github.com/Heaven323555/typescript-sdk",
+            "stars": 0,
+            "forks": 0,
+            "createdAt": "2022-02-03T02:56:30.000Z",
+            "updatedAt": "2026-02-09T08:17:00.000Z",
+            "pushedAt": "2026-02-09T08:16:56.000Z",
+            "language": "TypeScript",
+            "topics": [
+              "bitcoin",
+              "blockchain",
+              "bridge",
+              "cross-chain",
+              "crypto",
+              "cryptocurrency",
+              "ethereum",
+              "hashgraph",
+              "hedera",
+              "instagram",
+              "instagram-client",
+              "lmstudio",
+              "orca",
+              "sdk",
+              "solana",
+              "twitter-api",
+              "wagmi",
+              "zksnarks"
+            ]
+          }
+        ],
+        "onchain": []
+      },
+      "confidence": 21,
+      "momentum": "emerging",
+      "detectedAt": "2026-02-09T08:29:27.804Z"
+    }
+  ],
+  "buildIdeas": [
+    {
+      "title": "Agent Wallet Permissions",
+      "description": "Smart contract framework for granular permissions - let agents spend up to X tokens, only interact with Y protocols, with time locks.",
+      "problemSolved": "Agents need full wallet access currently, which is risky",
+      "targetUsers": "Anyone using AI agents for DeFi",
+      "techStack": [
+        "Anchor",
+        "Session keys"
+      ],
+      "complexity": "medium",
+      "narrativeId": "ai-agents"
+    },
+    {
+      "title": "Agent Reputation Protocol",
+      "description": "On-chain reputation system for AI agents based on their trading performance, prediction accuracy, and interaction history.",
+      "problemSolved": "No way to verify agent capabilities before delegating tasks or funds",
+      "targetUsers": "Users who want to delegate to AI agents, agent developers",
+      "techStack": [
+        "Anchor",
+        "TypeScript",
+        "Oracle integration"
+      ],
+      "complexity": "high",
+      "narrativeId": "ai-agents"
+    }
+  ],
+  "dataSources": {
+    "tweetsAnalyzed": 0,
+    "reposAnalyzed": 60,
+    "onchainSignals": 0
+  }
+}
